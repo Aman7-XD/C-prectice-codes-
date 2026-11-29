@@ -1,0 +1,33 @@
+
+#include<iostream>
+using namespace std;
+
+class student {
+public:
+
+    student(int a){
+        cout<<"One Parameter Constructor"<<endl;
+    }
+
+    student(int a, int b){
+        cout<<"Two Parameter Constructor"<<endl;
+    }
+
+    student(int a, int b, int c){
+        cout<<"Three Parameter Constructor"<<endl;
+    }
+
+    student(int a, int b, int c, int d){
+        cout<<"Four Parameter Constructor"<<endl;
+    }
+};
+
+int main(){
+
+    student s1(1);
+    student s2(1,2);
+    student s3(1,2,3);
+    student s4(1,2,3,4);
+
+    return 0;
+}
