@@ -1,0 +1,15 @@
+
+#include<iostream>
+using namespace std;
+
+class student {
+public:
+    student(int a){
+        cout<<"Age = "<<a;
+    }
+};
+
+int main(){
+    student s1(18);
+    return 0;
+}
